@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google tag (gtag.js) - GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CGPCYVQ9LV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CGPCYVQ9LV');
+  </script>
+  <title>오늘의 쓸모 | 추천템 링크 모음</title>
+  <meta name="description" content="삶의 질 수직 상승 생활·테크템 리뷰 ✨ 영상 속 제품 정보를 한눈에 확인하세요." />
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #14171f;
+      --muted: #656d7e;
+      --accent: #2563eb;
+      --accent-soft: #eff4ff;
+      --naver: #03c75a;
+      --border: #e6e9f0;
+      --shadow: 0 8px 24px rgba(16, 24, 40, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+      box-shadow: var(--shadow);
+      margin-bottom: 12px;
+    }
+    .title {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .bio {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .notice {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 11.5px;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    .search-box {
+      position: relative;
+      margin-bottom: 14px;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-size: 14px;
+      outline: none;
+    }
+    .search-box input:focus {
+      border-color: var(--accent);
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+      overflow-x: auto;
+    }
+    .tab {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .tab.active {
+      background: var(--text);
+      color: #fff;
+      border-color: var(--text);
+    }
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .card-top {
+      display: flex;
+      gap: 14px;
+      padding: 14px;
+      align-items: center;
+    }
+    .thumb {
+      width: 96px;
+      height: 96px;
+      border-radius: 12px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #f0f2f6;
+    }
+    .meta {
+      flex: 1;
+      min-width: 0;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 5px;
+    }
+    .item-title {
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 6px;
+      word-break: keep-all;
+    }
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .discount {
+      color: #ef4444;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    .price {
+      font-weight: 800;
+      font-size: 16px;
+    }
+    .orig {
+      font-size: 12px;
+      color: #9aa1b1;
+      text-decoration: line-through;
+    }
+    .rating {
+      margin-top: 4px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 0 14px 12px;
+    }
+    .tag {
+      font-size: 11.5px;
+      color: #475467;
+      background: #f2f4f7;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+    .cta-wrap {
+      padding: 0 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .cta {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--naver);
+      color: #fff;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .cta.coupang {
+      background: #e11d48;
+      font-size: 13.5px;
+      padding: 10px 14px;
+    }
+    .footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 11.5px;
+      color: #8b93a6;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <img class="avatar" src="logo.png" alt="오늘의 쓸모" />
+      <h1 class="title">오늘의 쓸모</h1>
+      <p class="bio">삶의 질 수직 상승 생활·테크템 리뷰 ✨<br>영상 속 번호로 바로 찾아보세요!</p>
+      <div class="socials">
+        <a class="social-pill" href="https://www.youtube.com/@sseulmo_lab_kr" target="_blank" rel="noopener">▶ 유튜브</a>
+        <a class="social-pill" href="https://www.instagram.com/sseulmo_lab_kr/" target="_blank" rel="noopener">📷 인스타그램</a>
+      </div>
+    </header>
+
+    <div class="notice">
+      이 페이지의 링크를 통해 구매가 이루어질 경우, 네이버 쇼핑 커넥트 또는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.
+    </div>
+
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="번호 또는 제품명으로 검색 (예: 01, 가습기)" />
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-cat="all">전체</button>
+      <button class="tab" data-cat="living">생활·가전</button>
+      <button class="tab" data-cat="tech">테크·IT</button>
+    </div>
+
+    <main class="list" id="itemList">
+      <article class="card" data-cat="living" data-keywords="02 도레이씨 안경닦이 김서림방지 극세사 클로스 겨울 안경">
+        <div class="card-top">
+          <img class="thumb" src="prod_02.jpg" alt="도레이씨 김서림방지 초극세사 안경닦이" />
+          <div class="meta">
+            <span class="badge">#02 · 겨울 꿀팁</span>
+            <h2 class="item-title">도레이씨 김서림방지 초극세사 안경닦이 (두다 edition)</h2>
+            <div class="price-row">
+              <span class="discount">20%</span>
+              <span class="price">5,440원</span>
+              <span class="orig">6,800원</span>
+            </div>
+            <div class="rating">⭐ 4.84 · 리뷰 71,265개</div>
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">김서림방지</span>
+          <span class="tag">초극세사</span>
+          <span class="tag">무료배송</span>
+        </div>
+        <div class="cta-wrap">
+          <a class="cta" href="https://naver.me/G8f84tJp" target="_blank" rel="noopener">네이버 스마트스토어에서 보기 →</a>
+        </div>
+      </article>
+      <article class="card" data-cat="living" data-keywords="01 듀플렉스 가습기 무드등 통세척 dp-g50uh 겨울">
+        <div class="card-top">
+          <img class="thumb" src="prod_01.jpg" alt="듀플렉스 3.5L 통세척 가습기" />
+          <div class="meta">
+            <span class="badge">#01 · 겨울 필수템</span>
+            <h2 class="item-title">듀플렉스 무드등 통세척 무소음 가습기 3.5L (DP-G50UH)</h2>
+            <div class="price-row">
+              <span class="discount">35%</span>
+              <span class="price">23,800원</span>
+              <span class="orig">36,900원</span>
+            </div>
+            <div class="rating">⭐ 4.81 · 리뷰 22,361개+</div>
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">완전 통세척</span>
+          <span class="tag">3.5L 대용량</span>
+          <span class="tag">무소음 무드등</span>
+        </div>
+        <div class="cta-wrap">
+          <a class="cta" href="https://naver.me/xk9G8cxM" target="_blank" rel="noopener">네이버 브랜드스토어 특가 보러가기 →</a>
+          <a class="cta coupang" href="https://link.coupang.com/a/jaBwchhLNc" target="_blank" rel="noopener">쿠팡에서 통세척 가습기 모아보기 →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer">
+      © 2026 오늘의 쓸모 (@sseulmo_lab_kr)
+    </footer>
+  </div>
+
+  <script>
+    const input = document.getElementById('searchInput');
+    const tabs = document.querySelectorAll('.tab');
+    const cards = document.querySelectorAll('.card');
+    let currentCat = 'all';
+
+    function filterCards() {
+      const q = input.value.trim().toLowerCase();
+      cards.forEach(card => {
+        const catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+        const text = (card.innerText + ' ' + (card.dataset.keywords || '')).toLowerCase();
+        const qOk = !q || text.includes(q);
+        card.style.display = (catOk && qOk) ? '' : 'none';
+      });
+    }
+
+    input.addEventListener('input', filterCards);
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        currentCat = tab.dataset.cat;
+        filterCards();
+      });
+    });
+
+    // GA4: 제휴 링크(네이버/쿠팡) 클릭 이벤트 전송
+    document.querySelectorAll('.cta').forEach(link => {
+      link.addEventListener('click', () => {
+        const card = link.closest('.card');
+        const badge = card ? card.querySelector('.badge') : null;
+        const titleEl = card ? card.querySelector('.item-title') : null;
+        const itemNo = badge ? (badge.textContent.match(/\d+/) || [''])[0] : '';
+        const platform = /coupang\.com/.test(link.hostname) ? 'coupang' : 'naver';
+        if (typeof gtag === 'function') {
+          gtag('event', 'affiliate_click', {
+            platform: platform,
+            item_no: itemNo,
+            item_title: titleEl ? titleEl.textContent.trim() : '',
+            link_url: link.href
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
