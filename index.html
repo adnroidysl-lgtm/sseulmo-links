@@ -291,8 +291,8 @@
           <span class="tag">국산·안전인증</span>
         </div>
         <div class="cta-wrap">
-          <a class="cta" href="https://naver.me/Ge7EQn50" target="_blank" rel="noopener">네이버 브랜드스토어에서 보기 →</a>
-          <a class="cta coupang" href="https://link.coupang.com/a/ja92uTwJW0" target="_blank" rel="noopener">쿠팡에서 한일의료기 탄소매트 보기 →</a>
+          <a class="cta" href="https://naver.me/Ge7EQn50" target="_blank" rel="noopener" data-platform="naver">네이버 브랜드스토어에서 보기 →</a>
+          <a class="cta coupang" href="https://link.coupang.com/a/ja92uTwJW0" target="_blank" rel="noopener" data-platform="coupang">쿠팡에서 한일의료기 탄소매트 보기 →</a>
         </div>
       </article>
       <article class="card" data-cat="living" data-keywords="02 도레이씨 안경닦이 김서림방지 극세사 클로스 겨울 안경">
@@ -315,8 +315,8 @@
           <span class="tag">무료배송</span>
         </div>
         <div class="cta-wrap">
-          <a class="cta" href="https://naver.me/G8f84tJp" target="_blank" rel="noopener">네이버 스마트스토어에서 보기 →</a>
-          <a class="cta coupang" href="https://link.coupang.com/a/jaKJsCjf5M" target="_blank" rel="noopener">쿠팡에서 도레이씨 안경닦이 보기 →</a>
+          <a class="cta" href="https://naver.me/G8f84tJp" target="_blank" rel="noopener" data-platform="naver">네이버 스마트스토어에서 보기 →</a>
+          <a class="cta coupang" href="https://link.coupang.com/a/jaKJsCjf5M" target="_blank" rel="noopener" data-platform="coupang">쿠팡에서 도레이씨 안경닦이 보기 →</a>
         </div>
       </article>
       <article class="card" data-cat="living" data-keywords="01 듀플렉스 가습기 무드등 통세척 dp-g50uh 겨울">
@@ -339,8 +339,8 @@
           <span class="tag">무소음 무드등</span>
         </div>
         <div class="cta-wrap">
-          <a class="cta" href="https://naver.me/xk9G8cxM" target="_blank" rel="noopener">네이버 브랜드스토어 특가 보러가기 →</a>
-          <a class="cta coupang" href="https://link.coupang.com/a/jaBwchhLNc" target="_blank" rel="noopener">쿠팡에서 통세척 가습기 모아보기 →</a>
+          <a class="cta" href="https://naver.me/xk9G8cxM" target="_blank" rel="noopener" data-platform="naver">네이버 브랜드스토어 특가 보러가기 →</a>
+          <a class="cta coupang" href="https://link.coupang.com/a/jaBwchhLNc" target="_blank" rel="noopener" data-platform="coupang">쿠팡에서 통세척 가습기 모아보기 →</a>
         </div>
       </article>
     </main>
@@ -383,7 +383,12 @@
         const badge = card ? card.querySelector('.badge') : null;
         const titleEl = card ? card.querySelector('.item-title') : null;
         const itemNo = badge ? (badge.textContent.match(/\d+/) || [''])[0] : '';
-        const platform = /coupang\.com/.test(link.hostname) ? 'coupang' : 'naver';
+        // 링크에 지정한 platform 값을 우선 쓰고, 없으면 도메인으로 판별한다.
+        const host = link.hostname;
+        const platform = link.dataset.platform
+          || (/coupang\.com$/.test(host) ? 'coupang'
+            : (/(^|\.)naver\.com$/.test(host) || host === 'naver.me') ? 'naver'
+            : host);
         if (typeof gtag === 'function') {
           gtag('event', 'affiliate_click', {
             platform: platform,
